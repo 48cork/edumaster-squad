@@ -1,0 +1,13 @@
+name: edumaster-squad
+version: 1.0.0
+description: "4-agent squad that automates lesson planning, activities, assessments and student FAQs for teachers"
+author: 48cork
+aios:
+  minVersion: "1.0.0"
+  type: squad
+components:
+  agents:
+    - planner-agent
+    - activity-agent
+    - evaluation-agent
+    - faq-agent
